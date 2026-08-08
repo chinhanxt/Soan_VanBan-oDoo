@@ -1,0 +1,17 @@
+# Node & Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.env.local
+
+# Python & Backend
+backend/__pycache__/
+backend/*/__pycache__/
+backend/*/*/__pycache__/
+backend/*.pyc
+backend/app.db
+backend/venv/
+backend/.venv/
+
+# Environment & Logs
+*.log
+.DS_Store

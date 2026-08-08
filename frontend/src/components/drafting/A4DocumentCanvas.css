@@ -1,0 +1,245 @@
+.a4-container-viewport {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  width: 100%;
+  background-color: var(--color-bg, #f1f5f9);
+  position: relative;
+  overflow: hidden;
+}
+
+/* Top Floating Interactive Zoom Controls Header Bar - Matches TemplateEditorPage */
+.a4-zoom-control-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 6px 12px;
+  background: #ffffff;
+  border-bottom: 1px solid #e2e8f0;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+  z-index: 10;
+  flex-shrink: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  box-sizing: border-box;
+}
+
+.zoom-left-group {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.zoom-percentage-badge {
+  font-size: 11px;
+  font-weight: 700;
+  color: #dc2626;
+  background-color: #fef2f2;
+  border: 1px solid #fca5a5;
+  padding: 2px 7px;
+  border-radius: 5px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+.zoom-action-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  padding: 3px 7px;
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 5px;
+  color: #475569;
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.zoom-action-btn:hover {
+  background-color: #f8fafc;
+  border-color: #94a3b8;
+  color: #0f172a;
+}
+
+.zoom-action-btn.reset-btn {
+  margin-left: 2px;
+}
+
+.zoom-action-btn.disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+.zoom-right-hint {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 10.5px;
+  color: #64748b;
+  font-weight: 500;
+}
+
+/* Scroll Area for A4 Canvas */
+.a4-scroll-area {
+  flex: 1;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 12px 10px 20px 10px;
+  box-sizing: border-box;
+  user-select: none;
+  cursor: grab;
+  position: relative;
+}
+
+.a4-scroll-area.is-dragging {
+  cursor: grabbing !important;
+}
+
+.a4-scroll-area.mode-fit {
+  overflow: hidden;
+}
+
+.a4-scroll-area.mode-zoom {
+  overflow: auto;
+}
+
+.a4-paper-scaler {
+  transition: transform 0.18s cubic-bezier(0.16, 1, 0.3, 1);
+  display: flex;
+  justify-content: center;
+}
+
+/* A4 Paper Document styling - EXACT match with A4PreviewCanvas (580px width) */
+.a4-paper-sheet {
+  width: 580px;
+  min-height: 800px;
+  background-color: #ffffff;
+  box-shadow: 0 8px 24px -4px rgba(0, 0, 0, 0.12), 0 2px 6px rgba(0, 0, 0, 0.04);
+  padding: 32px 36px;
+  font-family: "Times New Roman", Times, serif;
+  color: #111827;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-sizing: border-box;
+  border-radius: 3px;
+}
+
+.a4-empty-state-sheet {
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 60px 40px;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  border: 2px dashed #cbd5e1;
+  background-color: #fafafa;
+}
+
+.empty-state-title {
+  font-size: 18px;
+  font-weight: 800;
+  color: #334155;
+  margin: 16px 0 8px 0;
+}
+
+.empty-state-subtitle {
+  font-size: 13.5px;
+  color: #64748b;
+  max-width: 400px;
+  line-height: 1.5;
+}
+
+.doc-header-grid {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 16px;
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+.header-left-col {
+  text-align: center;
+  font-weight: bold;
+}
+
+.header-right-col {
+  text-align: center;
+  font-weight: bold;
+}
+
+.national-motto-sub {
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+.doc-title-block {
+  text-align: center;
+  margin: 20px 0 16px 0;
+}
+
+.doc-main-title {
+  font-size: 16px;
+  font-weight: bold;
+  letter-spacing: 0.5px;
+  margin-bottom: 6px;
+}
+
+.doc-sub-title {
+  font-size: 13px;
+  font-weight: bold;
+  font-style: italic;
+}
+
+.doc-body-content {
+  font-size: 13px;
+  line-height: 1.5;
+  text-align: justify;
+}
+
+.doc-body-content p {
+  margin-bottom: 10px;
+  text-indent: 10mm;
+}
+
+.a4-placeholder-text {
+  border: 1px dashed #cbd5e1;
+  background-color: #fafafa;
+  padding: 16px 20px;
+  border-radius: 6px;
+  color: #64748b;
+  font-style: italic;
+  font-size: 12.5px;
+  text-align: center;
+  margin: 20px 0;
+  line-height: 1.5;
+  font-family: "Times New Roman", Times, serif;
+}
+
+.doc-footer-grid {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 24px;
+  font-size: 12px;
+}
+
+.recipients-block {
+  font-size: 11px;
+  line-height: 1.4;
+}
+
+.signer-block {
+  text-align: center;
+  font-weight: bold;
+}
+
+.ai-disclaimer-note {
+  margin-top: 20px;
+  text-align: center;
+  font-size: 11px;
+  color: #6b7280;
+  font-family: -apple-system, sans-serif;
+}

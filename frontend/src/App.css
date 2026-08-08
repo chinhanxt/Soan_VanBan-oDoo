@@ -1,0 +1,77 @@
+.main-app-shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--color-bg, #f8fafc);
+}
+
+/* White Clean Application Toolbar Header */
+.main-app-toolbar {
+  height: 48px;
+  background-color: #ffffff;
+  color: #0f172a;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px;
+  border-bottom: 1px solid #e2e8f0;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+  z-index: 100;
+}
+
+.toolbar-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.brand-logo {
+  color: #dc2626;
+}
+
+.brand-name {
+  font-weight: 700;
+  font-size: 14px;
+  letter-spacing: 0.3px;
+  color: #0f172a;
+}
+
+.toolbar-nav-tabs {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  height: 100%;
+}
+
+.nav-tab-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  height: 34px;
+  padding: 0 14px;
+  background: transparent;
+  border: 1.5px solid transparent;
+  border-radius: 6px;
+  color: #64748b;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.nav-tab-btn:hover {
+  color: #dc2626;
+  background-color: #fef2f2;
+}
+
+/* Active tab: Clean Red Outline / Stroke (no solid block fill) */
+.nav-tab-btn.active {
+  color: #dc2626;
+  background-color: #fef2f2;
+  border-color: #dc2626;
+  box-shadow: none;
+}
+
+.main-app-view {
+  flex: 1;
+}
